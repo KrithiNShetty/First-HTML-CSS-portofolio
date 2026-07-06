@@ -1,0 +1,161 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:darkgray;
+    color:black;
+    
+}
+header{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:60px,20px,40px;
+    
+    
+
+}
+header h1{
+    font-size:60px;
+    margin-bottom:10px;
+    background:black;
+}
+header p{
+    font-size:30px;
+    margin-bottom:10px;
+    background:black;
+}
+button{
+    background:lightblue;;
+    color:black;
+    border:none;
+    padding:15px 35px;
+    font-size:15px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+    height:10px;
+    margin-bottom:10px;
+    align-text:center;
+    justify-items:center;
+    line-height:5px;
+    font-size:18px;
+}
+button hover{
+    background:darkgray;
+}
+nav{
+    background:darkgray;
+    text-align:center;
+    padding:20px;
+    
+    
+}
+nav a{
+    color:black;
+    text-decoration:none;
+    margin-right:30px;
+    font-weight:bold;
+    background:darkgray;
+}
+nav a: hover{
+    color:yellow;
+}
+.container{
+    width:80%;
+    text-align:center;
+    margin:40px auto;
+
+
+}
+
+section{
+    
+    padding:35px;
+    margin-bottom:30px;
+    border-radius:15px;
+    box-shadow:0px 4px 15pxrgba(0,0,0,0.15)
+}
+section h2{
+    color:black;
+    font-weight:100
+
+}
+section p{
+    line-height:normal;
+
+}
+#About{
+    text-align:center;
+    line-height:px;
+    background-color:lightgray;
+    box-shadow:0px 4px 10px black;
+
+    
+}
+#About h2{
+    font-size:30px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+#About p{
+    font-size:20px;
+    line-height:1.8;
+    
+}
+table{
+    width:70%;
+    border-collapse:collapse;
+    font-size:large;
+    margin-left:150px;
+    border: 2px solid black;
+    
+
+    
+}
+th{
+    color:blue;
+    font-size:large;
+    padding:12px;
+    border:3px solid black;
+}
+#Education{
+    background-color:lightgray;
+    box-shadow:0px 4px 10px black;
+}
+td{
+    padding:12px;
+    text-align:center;
+    border:3px solid black;
+}
+#Certification{
+    background-color:lightgray;
+    box-shadow:0px 4px 10px black;
+}
+#Certification ul{
+    width:fit-content;
+    margin:0 auto;
+    text-align:left;
+    padding-right:40px;
+
+
+}
+#Certification li{
+    font-size:20px;
+    margin-bottom:15px;
+    width:70%;
+    margin-left:200px;
+    
+
+}
+#certification h1{
+    text-align:center;
+}
+#contact{
+    background-color:lightgray;
+    box-shadow:0px 4px 10px black;
+}
